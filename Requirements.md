@@ -6,3 +6,5 @@
 4. Able to specific the poll closing date and time.
 5. Able to hide or show the poll's result after the poll closed.
 6. Votes or responses won't be able to edit or submit after the poll closed
+
+[Back to Home]([[Home]])
