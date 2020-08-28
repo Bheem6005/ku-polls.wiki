@@ -5,5 +5,6 @@
 3. Able to specify the poll closing date and time.
 4. Allow visitors to see the poll's result after the poll closed.
 5. The votes won't be able to edited or submitted after the poll closed.
+6. Able to specify visitors who can and cannot access to the polls. 
 
 Back to [[Home]]
