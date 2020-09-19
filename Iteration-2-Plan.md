@@ -34,7 +34,7 @@
 
 ## Task
 
-* [Project Board for Iteration 2]()
+* [Project Board for Iteration 2](https://github.com/Bheem6005/ku-polls/projects/2)
 
 ## Evaluation Criteria
 
